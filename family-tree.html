@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mti wa familia ya Madina Sharif — Umoja Hazina Yetu.">
+  <title>Familia Tree | Umoja Hazina Yetu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="tree-page">
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <img src="assets/logo.webp" alt="Nembo ya Umoja Hazina Yetu">
+    <span><strong>UMOJA HAZINA YETU</strong><small>Familia ya Madina Sharif</small></span>
+  </a>
+  <button class="menu-toggle" aria-label="Fungua menyu" aria-expanded="false">☰</button>
+  <nav class="main-nav">
+    <a href="index.html">Mwanzo</a>
+    <a class="active" href="family-tree.html">Familia Tree</a>
+    <a href="index.html#historia">Historia</a>
+    <a href="index.html#maadili">Maadili Yetu</a>
+  </nav>
+</header>
+
+<main>
+  <section class="tree-hero">
+    <div class="tree-hero-inner">
+      <div class="tree-hero-copy">
+        <div class="tree-kicker"><span></span> URITHI WA FAMILIA • VIZAZI VYETU</div>
+        <h1>Mti wa <em>Familia</em></h1>
+        <p>Kila jina lina historia. Kila mtu ana kumbukumbu. Huu ndio muunganiko wa familia ya Madina Sharif.</p>
+        <!-- <div class="tree-hero-meta"><span><b>09</b> Watoto</span><i></i><span><b>02</b> Matawi yaliyoainishwa</span></div> -->
+      </div>
+      <div class="tree-hero-logo"><img src="assets/logo.webp" alt="Nembo ya Umoja Hazina Yetu"></div>
+    </div>
+    <div class="tree-hero-bottom"><a href="index.html">MWANZO</a><span>/</span><strong>FAMILY TREE</strong></div>
+  </section>
+
+  <section class="tree-main">
+    <div class="tree-intro">
+      <div><span class="section-overline">KIZAZI CHA KWANZA</span><h2>Mizizi ya ukoo wetu</h2></div>
+      <p>Chagua tawi la familia lenye alama ya <b>“Fungua tawi”</b> kuona familia yake na watoto wake.</p>
+    </div>
+
+    <div class="lineage">
+      <div class="root-card">
+        <div class="root-emblem"><img src="assets/logo.webp" alt=""></div>
+        <div class="root-details">
+          <span class="node-label">WAZAZI WAANZILISHI</span>
+          <h3>Mzee Madina Sharif</h3>
+          <div class="root-union"><span></span><b>&</b><span></span></div>
+          <h3>Bi Hadia Ali Mjaka</h3>
+          <p>Chanzo cha ukoo wa Madina Sharif</p>
+        </div>
+        <div class="root-side-note">MIZIZI<br>YA FAMILIA</div>
+      </div>
+
+      <div class="generation-connector"><span></span><small>KIZAZI CHA PILI</small><span></span></div>
+      <div class="children-heading"><h3>Watoto wao</h3><span>Watoto 9</span></div>
+
+      <div class="descendants-grid">
+        <article class="descendant-card has-branch">
+          <div class="card-top"><span class="child-number">01</span><span class="card-kind">MTOTO</span></div>
+          <div class="person-symbol">SM</div>
+          <h3>Saidi Madina Sharif</h3>
+          <p>Matawi 2 ya familia</p>
+          <button class="open-branch" data-branch="saidi-details" aria-expanded="false">Fungua tawi <span>＋</span></button>
+          <div class="branch-details" id="saidi-details" hidden>
+            <div class="branch-title"><span>TAWI LA FAMILIA</span><strong>Saidi Madina Sharif</strong></div>
+            <div class="union-card"><div><small>MUME</small><b>Saidi Madina Sharif</b></div><span>♥</span><div><small>MKE</small><b>Amina</b></div></div>
+            <div class="branch-children"><small>WATOTO 4</small><div><span>Yunus Saidi Madina</span><span>Yussuf Saidi Madina</span><span>Faridi Saidi Madina</span><span>Idrisa Saidi Madina</span></div></div>
+            <div class="branch-divider"></div>
+            <div class="union-card"><div><small>MUME</small><b>Saidi Madina Sharif</b></div><span>♥</span><div><small>MKE</small><b>Maryam</b></div></div>
+            <div class="branch-children"><small>MTOTO 1</small><div><span>Ahmed Saidi Madina</span></div></div>
+          </div>
+        </article>
+
+        <article class="descendant-card has-branch">
+          <div class="card-top"><span class="child-number">02</span><span class="card-kind">MTOTO</span></div>
+          <div class="person-symbol">KM</div>
+          <h3>Kuluthum Madina Sharif</h3>
+          <p>Tawi la familia</p>
+          <button class="open-branch" data-branch="kuluthum-details" aria-expanded="false">Fungua tawi <span>＋</span></button>
+          <div class="branch-details" id="kuluthum-details" hidden>
+            <div class="branch-title"><span>TAWI LA FAMILIA</span><strong>Kuluthum Madina Sharif</strong></div>
+            <div class="union-card"><div><small>MKE</small><b>Kuluthum Madina Sharif</b></div><span>♥</span><div><small>MUME</small><b>Muhhemd</b></div></div>
+            <div class="branch-children"><small>WATOTO 2</small><div><span>Naitham Mohammed</span><span>Husna Muhammed</span></div></div>
+          </div>
+        </article>
+
+        <article class="descendant-card"><div class="card-top"><span class="child-number">03</span><span class="card-kind">MTOTO</span></div><div class="person-symbol">SM</div><h3>Sharif Madina Sharif</h3><p>Ukoo wa Madina Sharif</p><span class="no-branch">Tawi halijaongezwa</span></article>
+        <article class="descendant-card"><div class="card-top"><span class="child-number">04</span><span class="card-kind">MTOTO</span></div><div class="person-symbol">AM</div><h3>Abuubakar Madina Sharif</h3><p>Ukoo wa Madina Sharif</p><span class="no-branch">Tawi halijaongezwa</span></article>
+        <article class="descendant-card"><div class="card-top"><span class="child-number">05</span><span class="card-kind">MTOTO</span></div><div class="person-symbol">ZM</div><h3>Zainab Madina Sharif</h3><p>Ukoo wa Madina Sharif</p><span class="no-branch">Tawi halijaongezwa</span></article>
+        <article class="descendant-card"><div class="card-top"><span class="child-number">06</span><span class="card-kind">MTOTO</span></div><div class="person-symbol">AM</div><h3>Ali Madina Sharif</h3><p>Ukoo wa Madina Sharif</p><span class="no-branch">Tawi halijaongezwa</span></article>
+        <article class="descendant-card"><div class="card-top"><span class="child-number">07</span><span class="card-kind">MTOTO</span></div><div class="person-symbol">YM</div><h3>Yakoub Madina Sharif</h3><p>Ukoo wa Madina Sharif</p><span class="no-branch">Tawi halijaongezwa</span></article>
+        <article class="descendant-card"><div class="card-top"><span class="child-number">08</span><span class="card-kind">MTOTO</span></div><div class="person-symbol">ZM</div><h3>Zakaria Madina Sharif</h3><p>Ukoo wa Madina Sharif</p><span class="no-branch">Tawi halijaongezwa</span></article>
+        <article class="descendant-card"><div class="card-top"><span class="child-number">09</span><span class="card-kind">MTOTO</span></div><div class="person-symbol">TM</div><h3>Taufiq Madina Sharif</h3><p>Ukoo wa Madina Sharif</p><span class="no-branch">Tawi halijaongezwa</span></article>
+      </div>
+    </div>
+    <div class="tree-footnote"><span>✦</span><p><b>Urithi unaendelea.</b> Huu ni mwanzo wa kumbukumbu ya vizazi vyetu. Matawi mengine yanaweza kuongezwa kadri taarifa za familia zinavyokusanywa.</p></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <a class="footer-brand" href="index.html"><img src="assets/logo.webp" alt=""><span>UMOJA HAZINA YETU</span></a>
+  <p>Historia yetu. Umoja wetu. Urithi wetu.</p>
+  <small>© <span id="year"></span> Umoja Hazina Yetu. Haki zote zimehifadhiwa.</small>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
